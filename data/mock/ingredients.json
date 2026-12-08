@@ -1,0 +1,144 @@
+{
+  "schema_version": "0.1",
+  "synthetic": true,
+  "ingredients": [
+    {
+      "ingredient_id": "potato",
+      "name_fr": "Pomme de terre",
+      "name_ar": "بطاطا",
+      "unit": "g"
+    },
+    {
+      "ingredient_id": "onion",
+      "name_fr": "Oignon",
+      "name_ar": "بصل",
+      "unit": "g"
+    },
+    {
+      "ingredient_id": "tomato",
+      "name_fr": "Tomate",
+      "name_ar": "طماطم",
+      "unit": "g"
+    },
+    {
+      "ingredient_id": "egg",
+      "name_fr": "Œuf",
+      "name_ar": "بيض",
+      "unit": "count"
+    },
+    {
+      "ingredient_id": "oil",
+      "name_fr": "Huile",
+      "name_ar": "زيت",
+      "unit": "ml"
+    },
+    {
+      "ingredient_id": "salt",
+      "name_fr": "Sel",
+      "name_ar": "ملح",
+      "unit": "g"
+    },
+    {
+      "ingredient_id": "white_beans",
+      "name_fr": "Haricots blancs",
+      "name_ar": "لوبيا",
+      "unit": "g"
+    },
+    {
+      "ingredient_id": "lentils",
+      "name_fr": "Lentilles",
+      "name_ar": "عدس",
+      "unit": "g"
+    },
+    {
+      "ingredient_id": "rice",
+      "name_fr": "Riz",
+      "name_ar": "أرز",
+      "unit": "g"
+    },
+    {
+      "ingredient_id": "pasta",
+      "name_fr": "Pâtes",
+      "name_ar": "معكرونة",
+      "unit": "g"
+    },
+    {
+      "ingredient_id": "semolina",
+      "name_fr": "Semoule",
+      "name_ar": "سميد",
+      "unit": "g"
+    },
+    {
+      "ingredient_id": "couscous",
+      "name_fr": "Couscous sec",
+      "name_ar": "كسكس",
+      "unit": "g"
+    },
+    {
+      "ingredient_id": "carrot",
+      "name_fr": "Carotte",
+      "name_ar": "جزر",
+      "unit": "g"
+    },
+    {
+      "ingredient_id": "zucchini",
+      "name_fr": "Courgette",
+      "name_ar": "قرعة",
+      "unit": "g"
+    },
+    {
+      "ingredient_id": "chickpeas",
+      "name_fr": "Pois chiches",
+      "name_ar": "حمص",
+      "unit": "g"
+    },
+    {
+      "ingredient_id": "chicken",
+      "name_fr": "Poulet",
+      "name_ar": "دجاج",
+      "unit": "g"
+    },
+    {
+      "ingredient_id": "garlic",
+      "name_fr": "Ail",
+      "name_ar": "ثوم",
+      "unit": "g"
+    },
+    {
+      "ingredient_id": "tomato_paste",
+      "name_fr": "Concentré de tomate",
+      "name_ar": "طماطم مصبرة",
+      "unit": "g"
+    },
+    {
+      "ingredient_id": "bread",
+      "name_fr": "Pain",
+      "name_ar": "خبز",
+      "unit": "count"
+    },
+    {
+      "ingredient_id": "frik",
+      "name_fr": "Frik",
+      "name_ar": "فريك",
+      "unit": "g"
+    },
+    {
+      "ingredient_id": "rechta",
+      "name_fr": "Rechta sèche",
+      "name_ar": "رشتة",
+      "unit": "g"
+    },
+    {
+      "ingredient_id": "pepper",
+      "name_fr": "Poivron",
+      "name_ar": "فلفل",
+      "unit": "g"
+    },
+    {
+      "ingredient_id": "cheese",
+      "name_fr": "Fromage",
+      "name_ar": "جبن",
+      "unit": "g"
+    }
+  ]
+}

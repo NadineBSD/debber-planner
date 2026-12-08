@@ -1,0 +1,124 @@
+{
+  "schema_version": "0.1",
+  "wilaya": "Alger",
+  "excluded_ingredient_ids": [],
+  "excluded_recipe_ids": [],
+  "max_repeats_per_recipe": 2,
+  "mode": "weekly",
+  "household_size": 4,
+  "budget_centimes": 800000,
+  "max_cooking_time_minutes": 75,
+  "equipment": [
+    "stove",
+    "oven",
+    "couscoussier"
+  ],
+  "preference_scores": {
+    "loubia": 8,
+    "couscous_vegetables": 9,
+    "chorba_frik": 7,
+    "adas": 8
+  },
+  "slots": [
+    {
+      "slot_id": "d1_lunch",
+      "day_index": 1,
+      "meal_type": "lunch"
+    },
+    {
+      "slot_id": "d1_dinner",
+      "day_index": 1,
+      "meal_type": "dinner"
+    },
+    {
+      "slot_id": "d2_lunch",
+      "day_index": 2,
+      "meal_type": "lunch"
+    },
+    {
+      "slot_id": "d2_dinner",
+      "day_index": 2,
+      "meal_type": "dinner"
+    },
+    {
+      "slot_id": "d3_lunch",
+      "day_index": 3,
+      "meal_type": "lunch"
+    },
+    {
+      "slot_id": "d3_dinner",
+      "day_index": 3,
+      "meal_type": "dinner"
+    },
+    {
+      "slot_id": "d4_lunch",
+      "day_index": 4,
+      "meal_type": "lunch"
+    },
+    {
+      "slot_id": "d4_dinner",
+      "day_index": 4,
+      "meal_type": "dinner"
+    },
+    {
+      "slot_id": "d5_lunch",
+      "day_index": 5,
+      "meal_type": "lunch"
+    },
+    {
+      "slot_id": "d5_dinner",
+      "day_index": 5,
+      "meal_type": "dinner"
+    },
+    {
+      "slot_id": "d6_lunch",
+      "day_index": 6,
+      "meal_type": "lunch"
+    },
+    {
+      "slot_id": "d6_dinner",
+      "day_index": 6,
+      "meal_type": "dinner"
+    },
+    {
+      "slot_id": "d7_lunch",
+      "day_index": 7,
+      "meal_type": "lunch"
+    },
+    {
+      "slot_id": "d7_dinner",
+      "day_index": 7,
+      "meal_type": "dinner"
+    }
+  ],
+  "pantry": [
+    {
+      "ingredient_id": "potato",
+      "quantity": 1000
+    },
+    {
+      "ingredient_id": "onion",
+      "quantity": 500
+    },
+    {
+      "ingredient_id": "rice",
+      "quantity": 500
+    },
+    {
+      "ingredient_id": "egg",
+      "quantity": 6
+    },
+    {
+      "ingredient_id": "oil",
+      "quantity": 1000
+    },
+    {
+      "ingredient_id": "salt",
+      "quantity": 200
+    },
+    {
+      "ingredient_id": "pasta",
+      "quantity": 500
+    }
+  ]
+}

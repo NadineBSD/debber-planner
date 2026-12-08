@@ -1,0 +1,48 @@
+{
+  "schema_version": "0.1",
+  "wilaya": "Alger",
+  "excluded_ingredient_ids": [],
+  "excluded_recipe_ids": [],
+  "max_repeats_per_recipe": null,
+  "mode": "tonight",
+  "household_size": 1,
+  "budget_centimes": 30000,
+  "max_cooking_time_minutes": 30,
+  "equipment": [
+    "stove"
+  ],
+  "preference_scores": {
+    "omelette_batata": 9,
+    "makaroun_batata": 8,
+    "rice_egg": 6
+  },
+  "slots": [
+    {
+      "slot_id": "d1_dinner",
+      "day_index": 1,
+      "meal_type": "dinner"
+    }
+  ],
+  "pantry": [
+    {
+      "ingredient_id": "egg",
+      "quantity": 2
+    },
+    {
+      "ingredient_id": "potato",
+      "quantity": 1000
+    },
+    {
+      "ingredient_id": "pasta",
+      "quantity": 250
+    },
+    {
+      "ingredient_id": "oil",
+      "quantity": 200
+    },
+    {
+      "ingredient_id": "salt",
+      "quantity": 50
+    }
+  ]
+}
